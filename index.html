@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIMO - Registro de Incidentes Ambientais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Supabase SDK via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+</head>
+
+<body>
+    <div id="app">
+        <header class="main-header">
+            <div class="header-container">
+                <div class="logo-area">
+                    <div class="logo-placeholder">CIMO</div>
+                </div>
+                <div class="title-area">
+                    <h1>Registro de Incidente / Quase-incidente</h1>
+                    <h2>Programa de Recuperação de Áreas Degradadas (PRAD)</h2>
+                </div>
+                <nav class="nav-menu">
+                    <button id="view-form" class="nav-btn active">Novo Registro</button>
+                    <button id="view-dashboard" class="nav-btn">Painel de Registros</button>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <div class="loading-state" style="text-align:center; padding: 5rem; color: #666;">
+                <p>Carregando sistema...</p>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 CIMO - Sistema de Gestão Ambiental</p>
+        </footer>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification hidden"></div>
+
+    <!-- Unified Script -->
+    <script src="app.js" defer></script>
+</body>
+
+</html>
